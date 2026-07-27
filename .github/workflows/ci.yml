@@ -24,6 +24,7 @@ jobs:
         run: |
           set -euo pipefail
           test -s profile/README.md
+          test -s AGENTS.md
           test -s CONTRIBUTING.md
           test -s SECURITY.md
           test -s SUPPORT.md
